@@ -587,6 +587,13 @@ public final class Converters implements PublicStaticHelper {
     }
 
     /**
+     * {@see ConverterTextToCollectionListSemiColonStringList}
+     */
+    public static <C extends ConverterContext> Converter<C> textToSemiColonStringList() {
+        return ConverterTextToCollectionListSemiColonStringList.instance();
+    }
+    
+    /**
      * {@see ConverterTextToCollectionListStringList}
      */
     public static <C extends ConverterContext> Converter<C> textToStringList() {

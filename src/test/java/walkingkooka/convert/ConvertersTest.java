@@ -124,6 +124,7 @@ public final class ConvertersTest implements PublicStaticHelperTesting<Converter
                 "  TEXT to Path (walkingkooka.convert.ConverterTextToPath)\n" +
                 "  TEXT to PipeStringList (walkingkooka.convert.ConverterTextToCollectionListPipeStringList)\n" +
                 "  TEXT to Properties (walkingkooka.convert.ConverterTextToProperties)\n" +
+                "  TEXT to SemiColonStringList (walkingkooka.convert.ConverterTextToCollectionListSemiColonStringList)\n" +
                 "  TEXT to StringList (walkingkooka.convert.ConverterTextToCollectionListStringList)\n" +
                 "  TEXT to TsvStringList (walkingkooka.convert.ConverterTextToCollectionListTsvStringList)\n" +
                 "  TEXT to ZoneOffset (walkingkooka.convert.ConverterTextToZoneOffset)\n" +
