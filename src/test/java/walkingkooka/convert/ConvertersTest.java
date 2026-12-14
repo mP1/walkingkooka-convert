@@ -140,6 +140,7 @@ public final class ConvertersTest implements PublicStaticHelperTesting<Converter
                 "  to MultiLineText (walkingkooka.convert.ConverterToMultiLineText)\n" +
                 "  to PipeStringList (walkingkooka.convert.ConverterToPipeStringList)\n" +
                 "  to Properties (walkingkooka.convert.ConverterToProperties)\n" +
+                "  to SemiColonStringList (walkingkooka.convert.ConverterToSemiColonStringList)\n" +
                 "  to Text (walkingkooka.convert.ConverterToText)\n" +
                 "  to TsvStringList (walkingkooka.convert.ConverterToTsvStringList)\n"
         );
