@@ -702,6 +702,13 @@ public final class Converters implements PublicStaticHelper {
     }
 
     /**
+     * {@see ConverterToPipeStringList}
+     */
+    public static <C extends ConverterContext> Converter<C> toPipeStringList() {
+        return ConverterToPipeStringList.instance();
+    }
+    
+    /**
      * {@see ConverterToProperties}
      */
     public static <C extends ConverterContext> Converter<C> toProperties() {

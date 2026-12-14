@@ -138,6 +138,7 @@ public final class ConvertersTest implements PublicStaticHelperTesting<Converter
                 "  to DateTimeSymbols (walkingkooka.convert.ConverterToDateTimeSymbols)\n" +
                 "  to DecimalNumberSymbols (walkingkooka.convert.ConverterToDecimalNumberSymbols)\n" +
                 "  to MultiLineText (walkingkooka.convert.ConverterToMultiLineText)\n" +
+                "  to PipeStringList (walkingkooka.convert.ConverterToPipeStringList)\n" +
                 "  to Properties (walkingkooka.convert.ConverterToProperties)\n" +
                 "  to Text (walkingkooka.convert.ConverterToText)\n" +
                 "  to TsvStringList (walkingkooka.convert.ConverterToTsvStringList)\n"
