@@ -571,7 +571,14 @@ public final class Converters implements PublicStaticHelper {
     public static <C extends ConverterContext> Converter<C> textToPath() {
         return ConverterTextToPath.instance();
     }
-
+    
+    /**
+     * {@see ConverterTextToCollectionListPipeStringList}
+     */
+    public static <C extends ConverterContext> Converter<C> textToPipeStringList() {
+        return ConverterTextToCollectionListPipeStringList.instance();
+    }
+    
     /**
      * {@see ConverterTextToProperties}
      */
