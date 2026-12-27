@@ -21,6 +21,7 @@ package walkingkooka.convert;
  * A {@link TryingShortCircuitingConverter} that automatically converts {@link Character}, {@link CharSequence}, {@link walkingkooka.text.HasText} or {@link String}
  * to an intermediate {@link String} and then invoking a {@link #parseText(String, Class, ConverterContext)} to complete
  * the process of converting a text like value into a target value.
+ * A non-null value already of a supported target type is returned unchanged.
  */
 public interface TextToTryingShortCircuitingConverter<C extends ConverterContext> extends TryingShortCircuitingConverter<C> {
 
@@ -28,12 +29,14 @@ public interface TextToTryingShortCircuitingConverter<C extends ConverterContext
     default boolean canConvert(final Object value,
                                final Class<?> type,
                                final C context) {
-        // test isType is quicker so do first
-        return this.isTargetType(
+        if (!this.isTargetType(
             value,
             type,
             context
-        ) &&
+        )) {
+            return false;
+        }
+        return this.isAlreadyTargetType(value, type, context) ||
             context.canConvert(
                 value,
                 String.class
@@ -48,6 +51,9 @@ public interface TextToTryingShortCircuitingConverter<C extends ConverterContext
     default Object tryConvertOrFail(final Object value,
                                     final Class<?> type,
                                     final C context) {
+        if (this.isAlreadyTargetType(value, type, context)) {
+            return value;
+        }
         return this.parseText(
             context.convertOrFail(
                 value,
@@ -56,6 +62,16 @@ public interface TextToTryingShortCircuitingConverter<C extends ConverterContext
             type,
             context
         );
+    }
+
+    /**
+     * Use the GWT-compatible class check, leaving null handling to the parser.
+     * Converters targeting an interface can override this with an instanceof check.
+     */
+    default boolean isAlreadyTargetType(final Object value,
+                                        final Class<?> type,
+                                        final C context) {
+        return null != value && Converters.simple().canConvert(value, type, context);
     }
 
     Object parseText(final String value,

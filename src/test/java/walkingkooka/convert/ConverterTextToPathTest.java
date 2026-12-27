@@ -34,6 +34,14 @@ public final class ConverterTextToPathTest extends ConverterTextToTestCase<Conve
     }
 
     @Test
+    public void testConvertPathToPath() {
+        this.convertAndCheck(
+            Path.of("file1.txt"),
+            Path.class
+        );
+    }
+
+    @Test
     public void testConvertStringToPath() {
         final String text = "/temp/file1.txt";
 

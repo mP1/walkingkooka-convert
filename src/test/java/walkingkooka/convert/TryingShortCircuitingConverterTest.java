@@ -67,7 +67,7 @@ public final class TryingShortCircuitingConverterTest implements ConverterTestin
                 }
             }.convert(
                 "Hello",
-                String.class,
+                Integer.class,
                 CONTEXT
             )
         );
@@ -95,7 +95,7 @@ public final class TryingShortCircuitingConverterTest implements ConverterTestin
                 }
             }.convert(
                 "Hello",
-                String.class,
+                Integer.class,
                 CONTEXT
             )
         );

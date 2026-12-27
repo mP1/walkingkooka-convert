@@ -34,6 +34,22 @@ public final class TextToTryingShortCircuitingConverterTest implements Converter
     }
 
     @Test
+    public void testConvertAlreadyTargetType() {
+        this.convertAndCheck(
+            1234,
+            Integer.class
+        );
+    }
+
+    @Test
+    public void testConvertSameTypeButUnsupportedTargetFails() {
+        this.convertFails(
+            "1",
+            String.class
+        );
+    }
+
+    @Test
     public void testConvertNonTextFails() {
         this.convertFails(
             1,

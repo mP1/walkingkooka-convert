@@ -45,6 +45,13 @@ final class ConverterTextToPath<C extends ConverterContext> extends ConverterTex
     }
 
     @Override
+    public boolean isAlreadyTargetType(final Object value,
+                                       final Class<?> type,
+                                       final C context) {
+        return Path.class == type && value instanceof Path;
+    }
+
+    @Override
     public Path parseText(final String text,
                           final Class<?> type,
                           final C context) {

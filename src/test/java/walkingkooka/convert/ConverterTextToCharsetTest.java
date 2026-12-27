@@ -42,6 +42,14 @@ public final class ConverterTextToCharsetTest extends ConverterTextToTestCase<Co
     }
 
     @Test
+    public void testConvertCharsetToCharset() {
+        this.convertAndCheck(
+            CHARSET,
+            Charset.class
+        );
+    }
+
+    @Test
     public void testConvertStringUTF8ToCharset() {
         this.convertAndCheck(
             "UTF-8",

@@ -54,8 +54,8 @@ public final class ConverterTextToLocaleTest extends ConverterTextToTestCase<Con
     }
 
     @Test
-    public void testConvertLocaleToLocaleFails() {
-        this.convertFails(
+    public void testConvertLocaleToLocale() {
+        this.convertAndCheck(
             LOCALE,
             Locale.class
         );
