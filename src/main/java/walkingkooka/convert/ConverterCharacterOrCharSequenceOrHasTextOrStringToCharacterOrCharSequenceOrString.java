@@ -121,6 +121,6 @@ final class ConverterCharacterOrCharSequenceOrHasTextOrStringToCharacterOrCharSe
 
     @Override
     public String toString() {
-        return "Character or CharSequence or HasText or String to Character or CharSequence or String";
+        return "text-like to text-like";
     }
 }
