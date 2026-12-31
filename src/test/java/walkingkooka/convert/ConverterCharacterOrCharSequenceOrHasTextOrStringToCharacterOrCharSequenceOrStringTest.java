@@ -472,7 +472,7 @@ public final class ConverterCharacterOrCharSequenceOrHasTextOrStringToCharacterO
     public void testToString() {
         this.toStringAndCheck(
             this.createConverter(),
-            "Character or CharSequence or HasText or String to Character or CharSequence or String"
+            "text-like to text-like"
         );
     }
 
